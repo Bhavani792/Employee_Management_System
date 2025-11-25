@@ -13,3 +13,61 @@ out/
 # OS files
 .DS_Store
 Thumbs.db
+
+#############################
+# Java & Spring Boot
+#############################
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+#############################
+# Maven
+#############################
+.mvn/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+#############################
+# Gradle
+#############################
+.gradle/
+**/build/
+
+#############################
+# IDE: VS Code
+#############################
+.vscode/
+.history/
+
+#############################
+# IDE: IntelliJ IDEA
+#############################
+.idea/
+*.iml
+*.ipr
+*.iws
+
+#############################
+# IDE: Eclipse
+#############################
+.project
+.classpath
+.settings/
+.metadata/
+
+#############################
+# OS files
+#############################
+.DS_Store
+Thumbs.db
+
+#############################
+# Node / npm (if used)
+#############################
+node_modules/
