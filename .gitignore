@@ -1,0 +1,15 @@
+# IDE folders
+.metadata/
+.vscode/
+
+# Build & target
+target/
+bin/
+out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
